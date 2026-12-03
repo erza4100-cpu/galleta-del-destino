@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquimia Dulce | Cafetería Mágica</title>
+    <!-- Tipografías de fantasía y lectura limpia -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="navbar">
+        <div class="logo">✨ Alquimia Dulce</div>
+        <nav>
+            <ul class="nav-links" role="tablist">
+                <li>
+                    <button type="button" class="tab-btn activa" data-pestana="oraculo" role="tab" aria-selected="true">
+                        🥠 Galleta del Destino
+                    </button>
+                </li>
+                <li>
+                    <button type="button" class="tab-btn" data-pestana="menu" role="tab" aria-selected="false">
+                        📜 Menú
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal -->
+    <main id="inicio" class="contenedor-principal">
+        <!-- Tarjeta de Mochi -->
+        <section class="tarjeta-mochi">
+            <div class="avatar-mochi"></div>
+            <img src="presentandose mochi.png" alt="mochi" width="300" height="300">
+            <h1>¡Bienvenido a Alquimia Dulce!</h1>
+            <p class="presentacion">
+                Hola, viajero. Soy <strong>Mochi, el aprendiz de alquimia</strong>.
+                Elige una pestaña arriba para romper una galleta del destino o explorar nuestro menú.
+            </p>
+        </section>
+
+        <!-- Selector visual de pestañas -->
+        <div class="selector-pestanas">
+            <button type="button" class="pestana-card activa" data-pestana="oraculo">
+                🥠 Galleta del Destino
+            </button>
+            <button type="button" class="pestana-card" data-pestana="menu">
+                📜 Menú Completo
+            </button>
+        </div>
+
+        <!-- APARTADO / PESTAÑA 1: GALLETA DEL DESTINO -->
+        <section id="pestana-oraculo" class="contenido-pestana activa">
+            <div class="seccion-galleta">
+                <h2>La Galleta del Destino</h2>
+
+                <!-- Galleta interactiva -->
+                <div class="galleta-contenedor" id="galleta-btn" title="Haz clic para romper la galleta">
+                    <div class="galleta-visual" id="galleta-icono">🥠</div>
+                    <p class="instruccion" id="instruccion-texto">Toca la galleta para revelar tu suerte</p>
+                </div>
+
+                <!-- Papelito de la fortuna (oculto al inicio) -->
+                <div class="pergamino oculto" id="resultado-pergamino">
+                    <p class="etiqueta-destino">✦ El cosmos susurra: ✦</p>
+                    <p class="frase-fortuna" id="frase-texto">"Aquí aparecerá tu frase"</p>
+                    <div class="divisor">✧ ✦ ✧</div>
+                    <p class="etiqueta-bebida">Tu bebida predestinada es:</p>
+                    <h3 class="bebida-destino" id="bebida-texto">Nombre de la Bebida</h3>
+                    <button type="button" class="btn-reiniciar" id="btn-nueva">Hornear otra galleta</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- APARTADO / PESTAÑA 2: MENÚ -->
+        <section id="pestana-menu" class="contenido-pestana oculto">
+            <!-- Pociones Calientes y Frascos de Alquimia -->
+            <div id="pociones" class="seccion-menu">
+                <h2>Pociones Calientes</h2>
+                <div class="grid-bebidas">
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Elixir del Hurón Mago</h4>
+                            <span class="precio">Chico (12 oz) $68 · Grande (16 oz) $78</span>
+                        </div>
+                        <p>Latte de avellana con crema y barquillo.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Caldero de Cacao Oscuro</h4>
+                            <span class="precio">Chico (12 oz) $60 · Grande (16 oz) $70</span>
+                        </div>
+                        <p>Chocolate caliente con naranja y malvavisco.</p>
+                    </div>
+                </div>
+
+                <h2 class="subtitulo-seccion">frascos de Alquimia</h2>
+                <div class="grid-bebidas">
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Frasco del Hurón Flotante</h4>
+                            <span class="precio">Único (16 oz) $85</span>
+                        </div>
+                        <p>Bebida fría con tapioca, crema y barquillos</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Poción de Enredadera Esmeralda</h4>
+                            <span class="precio">Único (16 oz) $75</span>
+                        </div>
+                        <p>Infusión fría de té verde, manzana verde, menta fresca y perlas explosivas de kiwi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Infusiones Botanicas -->
+            <div id="infusiones" class="seccion-menu seccion-dividida">
+                <h2>Infusiones Botanicas</h2>
+                <div class="grid-bebidas">
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Brebaje del Viajero Té Negro</h4>
+                            <span class="precio">$55</span>
+                        </div>
+                        <p>Té negro tradicional con sabor a durazno dulce.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Hechizo de Sueño Profundo</h4>
+                            <span class="precio">$55</span>
+                        </div>
+                        <p>Lavanda, tila y manzana deshidratada.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Elixir de Rubí Carmesí</h4>
+                            <span class="precio">$58</span>
+                        </div>
+                        <p>Flor de jamaica, arándanos deshidratados, frambuesa, zarzamora y cáscara de naranja.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Néctar del Sol Frutal</h4>
+                            <span class="precio">$60</span>
+                        </div>
+                        <p>Mango dulce con maracuyá trozos de piña.</p>
+                    </div>
+                </div>
+
+                <div class="caja-acompanamientos">
+                    <h3>Acompañamientos clásicos para tu tetera</h3>
+                    <ul class="lista-extras">
+                        <li>Miel de abeja natural (en cucharita): <strong>Sin costo</strong></li>
+                        <li>Rodaja de limón o naranja: <strong>+$8</strong></li>
+                        <li>Vaso con hielo (para tomarlo frío): <strong>+$5</strong></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bocadillos del Gremio -->
+            <div id="bocadillos" class="seccion-menu seccion-dividida">
+                <h2>Bocadillos del Gremio</h2>
+                <div class="grid-bebidas">
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Tarta de Bosque Encantado</h4>
+                            <span class="precio">$54</span>
+                        </div>
+                        <p>Base crujiente de galleta, crema suave de zarzamora y moras azules con toque de limón.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Dona Glaseada de Matcha y Yuzu</h4>
+                            <span class="precio">$76</span>
+                        </div>
+                        <p>Dona horneada con glaseado vibrante de té verde y un toque cítrico refrescante de yuzu.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Panqué de Calabaza y Especias</h4>
+                            <span class="precio">$58</span>
+                        </div>
+                        <p>Pan húmedo de temporada con especias cálidas, semillas de calabaza tostadas y glaseado de calabaza de maple.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Tartaleta de Frutos y Crema de Azahar</h4>
+                            <span class="precio">$58</span>
+                        </div>
+                        <p>Masa sablé horneada rellena de crema pastelera ligera, higos o fresas y un toque sutil de azahar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Provisiones del Camino -->
+            <div id="provisiones" class="seccion-menu seccion-dividida">
+                <h2>Provisiones del Camino</h2>
+                <div class="grid-bebidas">
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Bagel del Bosque</h4>
+                            <span class="precio">$88</span>
+                        </div>
+                        <p>Bagel tostado con queso crema a las finas hierbas, espinaca tierna, pepino y aguacate en láminas.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Chapata del Guardián</h4>
+                            <span class="precio">$72</span>
+                        </div>
+                        <p>Pan chapata crujiente con pechuga de pollo a las hierbas, queso manchego gratinado y aderezo de albahaca.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Cuenco de Frutas Mágicas</h4>
+                            <span class="precio">$82</span>
+                        </div>
+                        <p>Fruta de temporada en cubos con yogurt griego natural, granola artesanal y un hilo de miel.</p>
+                    </div>
+                    <div class="item-bebida">
+                        <div class="encabezado-item">
+                            <h4>Ensalada de Enredadera</h4>
+                            <span class="precio">$64</span>
+                        </div>
+                        <p>Mezcla de lechugas, espinaca, fresas o manzana, nuez garapiñada, queso de cabra y vinagreta balsámica</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Visita nuestra pagina Alquimia Dulce • © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
